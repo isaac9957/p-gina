@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slow Demice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <span class="logo-icon">⚡</span>
+      <h1>Slow demice</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">El Juego</a></li>
+        <li><a href="#caracteristicas">Características</a></li>
+        <li><a href="#requisitos">Requisitos</a></li>
+        <li><a href="#discord">Comunidad</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-bg-parallax"><div class="hero-bg-img" id="hero-bg"></div></div>
+      <div class="hero-mist"></div>
+      <div class="void-abyss">
+        <div class="void-glow"></div>
+      </div>
+      <div class="void-dust" id="void-dust"></div>
+      <div class="hero-content">
+        <h2>EL CAOS <span class="highlight">TE LLAMA</span></h2>
+        <p>Explora un mundo donde el orden no existe. Solo tú y el caos.</p>
+        <a href="https://store.steampowered.com/" class="btn" id="buy-btn" target="_blank" rel="noopener noreferrer">Comprar Juego</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Sobre el <span class="highlight">Juego</span></h2>
+        <p class="section-sub reveal" style="--delay: 0.1s">Un metroidvania de acción y misterio.</p>
+        <div class="about-content">
+          <div class="about-text">
+            <p class="reveal" style="--delay: 0.2s">En <strong>Slow Demice</strong>, fuiste un caballero leal a tu reino, hasta que un impacto desconocido partió la tierra en dos y arrasó la mitad del reino. La onda expansiva te alcanzó y borró tu memoria. Empuñas un arma letal y despiertas entre ruinas, listo para descubrir la verdad de lo que realmente ocurrió.</p>
+            <p class="reveal" style="--delay: 0.3s">Explora un mundo interconectado lleno de secretos, domina el combate preciso y descubre qué pasó con tu reino.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trailer" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Tráiler</h2>
+        <p class="section-sub reveal" style="--delay: 0.1s">Mira el avance de Slow Demice.</p>
+        <div class="video-container reveal" style="--delay: 0.2s">
+          <iframe src="https://www.youtube.com/embed/Q3qJbwExnZE" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="caracteristicas" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Características</h2>
+        <p class="section-sub reveal" style="--delay: 0.1s">Lo que hace único a Slow Demice.</p>
+        <div class="features-grid">
+          <div class="feature-item reveal feature-clickable" style="--delay: 0.15s" onclick="toggleMap()">
+            <span class="feature-icon">🗺️</span>
+            <h3>Mundo Abierto</h3>
+            <p>Mapa interconectado lleno de atajos y secretos.</p>
+          </div>
+          <div class="feature-item reveal" style="--delay: 0.25s">
+            <span class="feature-icon">🗝️</span>
+            <h3>Habilidades y Progresión</h3>
+            <p>Desbloquea nuevas capacidades para acceder a áreas antes inalcanzables.</p>
+          </div>
+          <div class="feature-item reveal" style="--delay: 0.35s">
+            <span class="feature-icon">🎵</span>
+            <h3>Banda Sonora <span class="badge">Próximamente</span></h3>
+            <p>Música original que acompañará cada zona del juego — en desarrollo.</p>
+          </div>
+        </div>
+        <div class="map-panel" id="map-panel">
+          <div class="map-panel-inner">
+            <button class="map-close" onclick="toggleMap()">✕</button>
+            <h3>Mapa del Mundo</h3>
+            <p>Explora cada rincón de Slow Demice.</p>
+            <img src="img/Slow_Demice_EN_Map.png" alt="Mapa de Slow Demice">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="requisitos" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Requisitos del <span class="highlight">Sistema</span></h2>
+        <p class="section-sub reveal" style="--delay: 0.1s">Para que Slow Demice corra sin problemas.</p>
+        <div class="specs reveal" style="--delay: 0.2s">
+          <div class="specs-group">
+            <div class="specs-toggle" onclick="this.classList.toggle('active');this.nextElementSibling.classList.toggle('open')">
+              <span class="specs-label">Mínimos</span>
+              <span class="specs-arrow">▼</span>
+            </div>
+            <div class="specs-content">
+              <ul>
+                <li><strong>SO:</strong> Windows 10</li>
+                <li><strong>CPU:</strong> Intel i5 / Ryzen 3</li>
+                <li><strong>RAM:</strong> 8 GB</li>
+                <li><strong>GPU:</strong> GTX 960 / RX 460</li>
+                <li><strong>Disco:</strong> 10 GB de espacio disponible</li>
+              </ul>
+            </div>
+          </div>
+          <div class="specs-group">
+            <div class="specs-toggle" onclick="this.classList.toggle('active');this.nextElementSibling.classList.toggle('open')">
+              <span class="specs-label">Recomendados</span>
+              <span class="specs-arrow">▼</span>
+            </div>
+            <div class="specs-content">
+              <ul>
+                <li><strong>SO:</strong> Windows 11</li>
+                <li><strong>CPU:</strong> Intel i7 / Ryzen 5</li>
+                <li><strong>RAM:</strong> 16 GB</li>
+                <li><strong>GPU:</strong> GTX 1660 / RX 580</li>
+                <li><strong>Disco:</strong> 10 GB de espacio disponible</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Contáctanos</h2>
+        <p class="section-sub reveal" style="--delay: 0.1s">¿Algún problema con el juego? Contáctanos.</p>
+        <form>
+          <input type="text" placeholder="Tu nombre" required class="reveal" style="--delay: 0.2s">
+          <input type="email" placeholder="Tu email" required class="reveal" style="--delay: 0.25s">
+          <textarea placeholder="Mensaje..." rows="5" required class="reveal" style="--delay: 0.3s"></textarea>
+          <button type="submit" class="btn reveal" style="--delay: 0.35s">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="discord" class="section">
+      <div class="container">
+        <div class="discord-card reveal">
+            <div class="discord-icon">
+              <img src="img/Discord Logo ( icon pack ) Discord Logo download free.jpg" alt="Discord">
+            </div>
+          <h3>Únete a la <span class="highlight">comunidad</span></h3>
+          <p>Discute el juego, reporta bugs y comparte ideas con otros jugadores.</p>
+          <a href="https://discord.com/invite/6ZzUQXMYtS" class="btn discord-btn" target="_blank" rel="noopener noreferrer">Entrar al Discord</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">⚡</span>
+          <h3>SLOW DEMICE</h3>
+        </div>
+        <p>&copy; 2026 Slow Demice — En desarrollo.</p>
+        <img src="img/descarga.jpg" alt="Logo" class="footer-logo">
+        </div>
+        </div>
+    </footer>
+  <script>
+    document.getElementById('buy-btn').addEventListener('click', function(e) {
+      this.classList.add('shockwave');
+      setTimeout(() => this.classList.remove('shockwave'), 700);
+    });
+
+    const dust = document.getElementById('void-dust');
+    const sandColors = ['#e8d5b7','#d4c4a8','#c9b896','#f5e6d3','#e8dcc8','#d6c5a3','#f0e0c8'];
+    const glowColors = ['#f5c518','#e8b815','#ffd700','#fae57a'];
+    const particles = [
+      { type: 'dust-rise', count: 35 },
+      { type: 'dust-fall', count: 25 },
+      { type: 'dust-drift', count: 20 },
+      { type: 'dust-ember', count: 15 },
+      { type: 'dust-debris', count: 10 }
+    ];
+
+    particles.forEach(p => {
+      for (let i = 0; i < p.count; i++) {
+        const span = document.createElement('span');
+        span.className = p.type;
+        const size = p.type === 'dust-debris' ? 4 + Math.random() * 5 : p.type === 'dust-ember' ? 1 + Math.random() * 2.5 : 1 + Math.random() * 4;
+        const dur = p.type === 'dust-debris' ? 12 + Math.random() * 10 : p.type === 'dust-ember' ? 6 + Math.random() * 6 : 5 + Math.random() * 8;
+        const del = Math.random() * 15;
+        const pos = Math.random() * 100;
+        const topPos = 5 + Math.random() * 70;
+        const isGlow = p.type === 'dust-ember' || Math.random() > 0.7;
+        const color = p.type === 'dust-ember' ? glowColors[Math.floor(Math.random() * glowColors.length)] : sandColors[Math.floor(Math.random() * sandColors.length)];
+        const isCircle = p.type === 'dust-ember' || Math.random() > 0.35;
+        const opacityVal = 0.3 + Math.random() * 0.7;
+        const xDrift = -50 + Math.random() * 100;
+
+        let posStyle, glowStyle = '';
+        if (p.type === 'dust-rise') posStyle = 'bottom: -5%';
+        else if (p.type === 'dust-fall') posStyle = 'top: -5%';
+        else if (p.type === 'dust-drift') posStyle = 'top: ' + topPos + '%';
+        else if (p.type === 'dust-ember') { posStyle = 'bottom: -5%'; glowStyle = 'box-shadow: 0 0 ' + (2 + size * 2) + 'px ' + color + ';'; }
+        else posStyle = 'bottom: -5%';
+
+        span.style.cssText = `
+          left: ${pos}%;
+          ${posStyle};
+          width: ${size}px;
+          height: ${size}px;
+          background: ${color};
+          animation-duration: ${dur}s;
+          animation-delay: ${del}s;
+          opacity: ${opacityVal};
+          --drift: ${xDrift}px;
+          ${glowStyle}
+        `;
+        if (!isCircle) span.style.borderRadius = (30 + Math.random() * 40) + '% ' + (30 + Math.random() * 40) + '% ' + (40 + Math.random() * 30) + '% ' + (40 + Math.random() * 30) + '%';
+        dust.appendChild(span);
+      }
+    });
+
+    /* ===== SCROLL REVEAL ===== */
+    let mapOpen = false;
+    function toggleMap() {
+      const panel = document.getElementById('map-panel');
+      mapOpen = !mapOpen;
+      panel.classList.toggle('open', mapOpen);
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ===== MOUSE PARALLAX ===== */
+    const hero = document.querySelector('.hero');
+    const heroLayers = {
+      parallax: hero?.querySelector('.hero-bg-parallax'),
+      mist: hero?.querySelector('.hero-mist'),
+      overlay: hero?.querySelector('.hero-overlay'),
+      content: hero?.querySelector('.hero-content')
+    };
+
+    const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+    if (hero && !isTouchDevice) {
+      hero.addEventListener('mousemove', (e) => {
+        const x = (e.clientX / window.innerWidth - 0.5) * 2;
+        const y = (e.clientY / window.innerHeight - 0.5) * 2;
+
+        if (heroLayers.parallax) heroLayers.parallax.style.transform = `translate(${x * -8}px, ${y * -5}px)`;
+        if (heroLayers.mist) heroLayers.mist.style.transform = `translate(${x * 14}px, ${y * 8}px)`;
+        if (heroLayers.overlay) heroLayers.overlay.style.transform = `translate(${x * 3}px, ${y * 2}px)`;
+        if (heroLayers.content) heroLayers.content.style.transform = `translate(${x * 6}px, ${y * 4}px)`;
+      });
+
+      hero.addEventListener('mouseleave', () => {
+        Object.values(heroLayers).forEach(el => {
+          if (el) el.style.transform = '';
+        });
+      });
+    }
+  </script>
+</body>
+</html>
